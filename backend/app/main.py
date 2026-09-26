@@ -7,6 +7,11 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from strawberry.fastapi import GraphQLRouter
 from huggingface_hub import hf_hub_download
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from prometheus_fastapi_instrumentator import Instrumentator
 
 from backend.app.config.settings import settings
